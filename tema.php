@@ -10,7 +10,7 @@
  * Usa     : header.php, footer.php, imagen().
  *
  * @package SaludMental
- * @author  [Nombre del integrante B]
+ * @author  [Josué Abdiel Martínez Méndez 502]
  * @version 1.0
  * @since   2026-11
  */
