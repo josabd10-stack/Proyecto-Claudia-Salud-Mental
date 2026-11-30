@@ -8,7 +8,7 @@
  * Nota    : footer.php cierra <main>; el logo se cambia en <img>.
  *
  * @package SaludMental
- * @author  [Nombre del integrante B]
+ * @author  [Josué Abdiel Martínez Méndez 502]
  * @version 1.0
  * @since   2026-11
  */
