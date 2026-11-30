@@ -10,7 +10,7 @@
  * Define  : $pagina = "inicio" y $titulo antes de incluir el encabezado.
  *
  * @package SaludMental
- * @author  [Nombre del integrante B]
+ * @author  [Josué Abdiel Martínez Méndez 502]
  * @version 1.0
  * @since   2026-11
  */
